@@ -1,0 +1,41 @@
+--mode train
+
+--dataset RSSUD
+--data_path /home/lvpin/Desktop/UDE/合成数据集/RSSUD
+--filenames_file_train /home/lvpin/Desktop/UDE/models/my_model/data_splits/gazebo_my_train.txt
+
+#--dataset RSRUD
+#--data_path /home/lvpin/Desktop/UDE/uwarm_get_dataset/src/datasets_generate/RSRUD
+#--filenames_file_train /home/lvpin/Desktop/UDE/models/my_model/data_splits/tank_my_train.txt
+
+
+--input_height 376
+--input_width 672
+--weight_decay 1e-2
+--batch_size 2
+--num_epochs 100
+--learning_rate 2e-5
+--end_learning_rate -1
+
+
+--log_directory ./logs/gazebo/RSFNet/1
+--checkpoint_path ''
+--log_freq 100
+--save_freq 5000
+
+
+--do_online_eval
+--eval_freq 1000
+--filenames_file_eval /home/lvpin/Desktop/UDE/models/my_model/data_splits/gazebo_my_val.txt
+#--filenames_file_eval /home/lvpin/Desktop/UDE/models/my_model/data_splits/tank_my_val.txt
+
+--min_depth 0
+--max_depth 10
+--min_depth_eval 1e-6
+--max_depth_eval 8
+--num_threads 4
+--gpu 0
+
+
+
+
